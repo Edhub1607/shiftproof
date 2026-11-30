@@ -1,0 +1,6 @@
+features,val_rmse
+raw sensors + settings,19.84
+"residual, current cycle only",19.81
+"residual, smoothed 3 + current",19.37
+"residual, smoothed 20 + current",18.65
+"residual, smoothed 3 + 20 + current",14.14

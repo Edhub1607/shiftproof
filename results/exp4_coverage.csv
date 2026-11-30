@@ -1,0 +1,3 @@
+scenario,mean,min
+in-distribution,0.906,0.892
+new regime,0.897,0.728

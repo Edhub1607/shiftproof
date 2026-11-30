@@ -1,0 +1,201 @@
+gamma,seed,model,split,rmse
+0.0,0,raw,in-distribution,17.463478376433873
+0.0,0,raw,after policy change,16.265511067712993
+0.0,0,raw+history,in-distribution,14.283709605069186
+0.0,0,raw+history,after policy change,13.141132137012526
+0.0,0,causal,in-distribution,14.341406098245308
+0.0,0,causal,after policy change,13.3445494772498
+0.0,0,oracle-health,in-distribution,4.461553090402792
+0.0,0,oracle-health,after policy change,3.469123283734157
+0.0,1,raw,in-distribution,15.634397920628484
+0.0,1,raw,after policy change,17.277958132722933
+0.0,1,raw+history,in-distribution,12.563052614694092
+0.0,1,raw+history,after policy change,13.911733395675173
+0.0,1,causal,in-distribution,12.495590894935622
+0.0,1,causal,after policy change,13.588364796460864
+0.0,1,oracle-health,in-distribution,3.625321814461395
+0.0,1,oracle-health,after policy change,3.409608086430204
+0.0,2,raw,in-distribution,16.872239259114735
+0.0,2,raw,after policy change,16.348687825308602
+0.0,2,raw+history,in-distribution,13.866095053421311
+0.0,2,raw+history,after policy change,13.682935451599255
+0.0,2,causal,in-distribution,13.519691359008869
+0.0,2,causal,after policy change,13.308466317190431
+0.0,2,oracle-health,in-distribution,3.23921240568411
+0.0,2,oracle-health,after policy change,2.741240010202128
+0.0,3,raw,in-distribution,17.964247235871543
+0.0,3,raw,after policy change,15.795225158573043
+0.0,3,raw+history,in-distribution,14.98141476388759
+0.0,3,raw+history,after policy change,12.78835097810891
+0.0,3,causal,in-distribution,14.990125256348419
+0.0,3,causal,after policy change,12.678096463658424
+0.0,3,oracle-health,in-distribution,4.421288620338845
+0.0,3,oracle-health,after policy change,3.031769064598283
+0.0,4,raw,in-distribution,14.978905349126224
+0.0,4,raw,after policy change,15.089310606408532
+0.0,4,raw+history,in-distribution,11.982331967496362
+0.0,4,raw+history,after policy change,12.263999901737945
+0.0,4,causal,in-distribution,12.183782294041917
+0.0,4,causal,after policy change,12.115932077889918
+0.0,4,oracle-health,in-distribution,2.9594937452567907
+0.0,4,oracle-health,after policy change,2.723714976706208
+0.25,0,raw,in-distribution,14.372743127542625
+0.25,0,raw,after policy change,15.282948743351787
+0.25,0,raw+history,in-distribution,11.438435722957541
+0.25,0,raw+history,after policy change,13.093711768579231
+0.25,0,causal,in-distribution,11.12049065729476
+0.25,0,causal,after policy change,12.439800938849615
+0.25,0,oracle-health,in-distribution,2.617367159095716
+0.25,0,oracle-health,after policy change,4.029094882234857
+0.25,1,raw,in-distribution,17.38584378233335
+0.25,1,raw,after policy change,15.897486280415531
+0.25,1,raw+history,in-distribution,13.76259405626961
+0.25,1,raw+history,after policy change,12.71049341647974
+0.25,1,causal,in-distribution,13.913542802215852
+0.25,1,causal,after policy change,12.171409975978275
+0.25,1,oracle-health,in-distribution,4.208765025739485
+0.25,1,oracle-health,after policy change,4.251456107614133
+0.25,2,raw,in-distribution,15.486590329688335
+0.25,2,raw,after policy change,15.13287164286574
+0.25,2,raw+history,in-distribution,12.567501882070408
+0.25,2,raw+history,after policy change,12.99695169444198
+0.25,2,causal,in-distribution,12.294722305818363
+0.25,2,causal,after policy change,12.261846618940721
+0.25,2,oracle-health,in-distribution,2.929758739572241
+0.25,2,oracle-health,after policy change,3.8907489094216743
+0.25,3,raw,in-distribution,16.026361355625983
+0.25,3,raw,after policy change,17.087538205923593
+0.25,3,raw+history,in-distribution,12.512538538328794
+0.25,3,raw+history,after policy change,14.194904450099726
+0.25,3,causal,in-distribution,12.606462057320085
+0.25,3,causal,after policy change,13.306088121886368
+0.25,3,oracle-health,in-distribution,3.1527798792689468
+0.25,3,oracle-health,after policy change,4.193403072557272
+0.25,4,raw,in-distribution,16.974818028896067
+0.25,4,raw,after policy change,16.694867846068398
+0.25,4,raw+history,in-distribution,13.637867276455975
+0.25,4,raw+history,after policy change,13.782790204076443
+0.25,4,causal,in-distribution,13.610945293419128
+0.25,4,causal,after policy change,13.164007616520898
+0.25,4,oracle-health,in-distribution,3.5242810319477873
+0.25,4,oracle-health,after policy change,4.397739767699067
+0.5,0,raw,in-distribution,15.208797037735598
+0.5,0,raw,after policy change,16.761505502101116
+0.5,0,raw+history,in-distribution,11.611461100181758
+0.5,0,raw+history,after policy change,14.474149259520194
+0.5,0,causal,in-distribution,11.829354809323274
+0.5,0,causal,after policy change,12.718914507477923
+0.5,0,oracle-health,in-distribution,2.482922337324962
+0.5,0,oracle-health,after policy change,6.170529424219116
+0.5,1,raw,in-distribution,14.507071323449788
+0.5,1,raw,after policy change,15.114729451541349
+0.5,1,raw+history,in-distribution,11.038443578904625
+0.5,1,raw+history,after policy change,13.383434262497268
+0.5,1,causal,in-distribution,11.09093443741721
+0.5,1,causal,after policy change,11.911451102812107
+0.5,1,oracle-health,in-distribution,2.3985188186699173
+0.5,1,oracle-health,after policy change,5.984699681632192
+0.5,2,raw,in-distribution,16.852667333287325
+0.5,2,raw,after policy change,17.766749019521093
+0.5,2,raw+history,in-distribution,13.547841980359246
+0.5,2,raw+history,after policy change,15.843465163875015
+0.5,2,causal,in-distribution,13.205168066125472
+0.5,2,causal,after policy change,13.652801861661285
+0.5,2,oracle-health,in-distribution,3.3430954327812827
+0.5,2,oracle-health,after policy change,6.232714626429032
+0.5,3,raw,in-distribution,14.813923515121514
+0.5,3,raw,after policy change,15.779393819027733
+0.5,3,raw+history,in-distribution,12.006354818543505
+0.5,3,raw+history,after policy change,14.00220528043523
+0.5,3,causal,in-distribution,11.9749003485508
+0.5,3,causal,after policy change,12.554050156607142
+0.5,3,oracle-health,in-distribution,2.432396066358583
+0.5,3,oracle-health,after policy change,6.146433093585081
+0.5,4,raw,in-distribution,16.48539562277509
+0.5,4,raw,after policy change,15.747526151346714
+0.5,4,raw+history,in-distribution,12.62049828805044
+0.5,4,raw+history,after policy change,14.863614268931343
+0.5,4,causal,in-distribution,12.928724144440176
+0.5,4,causal,after policy change,12.79020099469414
+0.5,4,oracle-health,in-distribution,2.8058751722484065
+0.5,4,oracle-health,after policy change,6.197160893914137
+0.75,0,raw,in-distribution,14.30059818198041
+0.75,0,raw,after policy change,16.241086040810824
+0.75,0,raw+history,in-distribution,10.719844375861035
+0.75,0,raw+history,after policy change,15.579064791686175
+0.75,0,causal,in-distribution,10.830689894651277
+0.75,0,causal,after policy change,12.407093725501365
+0.75,0,oracle-health,in-distribution,2.3104868628124033
+0.75,0,oracle-health,after policy change,8.631145083052946
+0.75,1,raw,in-distribution,14.393275846827326
+0.75,1,raw,after policy change,18.069609371600993
+0.75,1,raw+history,in-distribution,10.62637443349017
+0.75,1,raw+history,after policy change,17.549849121246595
+0.75,1,causal,in-distribution,10.79230507858842
+0.75,1,causal,after policy change,14.098849379495306
+0.75,1,oracle-health,in-distribution,2.2420923457129107
+0.75,1,oracle-health,after policy change,9.04352056393395
+0.75,2,raw,in-distribution,14.454494022913506
+0.75,2,raw,after policy change,16.533856077777504
+0.75,2,raw+history,in-distribution,10.973641945893608
+0.75,2,raw+history,after policy change,16.984675255962426
+0.75,2,causal,in-distribution,11.061302299178635
+0.75,2,causal,after policy change,12.770497597900366
+0.75,2,oracle-health,in-distribution,2.382164211056576
+0.75,2,oracle-health,after policy change,8.640030595948359
+0.75,3,raw,in-distribution,14.466880673780814
+0.75,3,raw,after policy change,16.676979051540002
+0.75,3,raw+history,in-distribution,10.85364317968003
+0.75,3,raw+history,after policy change,15.635933363095132
+0.75,3,causal,in-distribution,11.090024354523512
+0.75,3,causal,after policy change,13.108123758074315
+0.75,3,oracle-health,in-distribution,2.2670360276741883
+0.75,3,oracle-health,after policy change,8.907705177550252
+0.75,4,raw,in-distribution,16.354731502522846
+0.75,4,raw,after policy change,17.92303467933995
+0.75,4,raw+history,in-distribution,12.417066697602463
+0.75,4,raw+history,after policy change,17.014780351215133
+0.75,4,causal,in-distribution,12.978239623717672
+0.75,4,causal,after policy change,14.145387413250265
+0.75,4,oracle-health,in-distribution,3.545745537516542
+0.75,4,oracle-health,after policy change,9.29798930615196
+1.0,0,raw,in-distribution,15.645728797764797
+1.0,0,raw,after policy change,17.17734746293606
+1.0,0,raw+history,in-distribution,10.512283446230661
+1.0,0,raw+history,after policy change,19.52956371158473
+1.0,0,causal,in-distribution,11.04223105639544
+1.0,0,causal,after policy change,12.834955923403257
+1.0,0,oracle-health,in-distribution,2.1795819260078875
+1.0,0,oracle-health,after policy change,11.549984396165781
+1.0,1,raw,in-distribution,14.208463649206923
+1.0,1,raw,after policy change,18.226690278571564
+1.0,1,raw+history,in-distribution,10.141295208811687
+1.0,1,raw+history,after policy change,17.633362080212596
+1.0,1,causal,in-distribution,10.360275582475213
+1.0,1,causal,after policy change,13.863427122877932
+1.0,1,oracle-health,in-distribution,2.4706600366333737
+1.0,1,oracle-health,after policy change,12.042234417808142
+1.0,2,raw,in-distribution,15.300619171182708
+1.0,2,raw,after policy change,19.600708621566724
+1.0,2,raw+history,in-distribution,10.98951384189115
+1.0,2,raw+history,after policy change,22.0964708893486
+1.0,2,causal,in-distribution,11.564987236573643
+1.0,2,causal,after policy change,15.36649788077393
+1.0,2,oracle-health,in-distribution,2.1292212684975036
+1.0,2,oracle-health,after policy change,12.449626578842329
+1.0,3,raw,in-distribution,14.59165230084571
+1.0,3,raw,after policy change,18.29744653165895
+1.0,3,raw+history,in-distribution,10.353403153983251
+1.0,3,raw+history,after policy change,20.52035347009504
+1.0,3,causal,in-distribution,10.963310101229432
+1.0,3,causal,after policy change,13.32260896333206
+1.0,3,oracle-health,in-distribution,2.3958744010560418
+1.0,3,oracle-health,after policy change,11.611923459806004
+1.0,4,raw,in-distribution,13.993318450877453
+1.0,4,raw,after policy change,18.57102447959658
+1.0,4,raw+history,in-distribution,10.284701460844904
+1.0,4,raw+history,after policy change,19.91079604430169
+1.0,4,causal,in-distribution,10.905447092283753
+1.0,4,causal,after policy change,13.64703601793895
+1.0,4,oracle-health,in-distribution,2.683867326635296
+1.0,4,oracle-health,after policy change,11.448812932902161

@@ -1,0 +1,28 @@
+scenario,failure_cost,policy,cost,cost_sd,failure_rate
+in-distribution,50.0,fixed-age,24.074,1.166,0.064
+in-distribution,50.0,lower-bound,12.656,1.409,0.032
+in-distribution,50.0,oracle,10.0,0.0,0.0
+in-distribution,50.0,point,11.908,0.355,0.013
+in-distribution,100.0,fixed-age,25.024,0.288,0.019
+in-distribution,100.0,lower-bound,14.259,3.41,0.032
+in-distribution,100.0,oracle,10.0,0.0,0.0
+in-distribution,100.0,point,12.549,0.895,0.013
+in-distribution,200.0,fixed-age,26.524,2.299,0.013
+in-distribution,200.0,lower-bound,17.464,7.413,0.032
+in-distribution,200.0,oracle,10.0,0.0,0.0
+in-distribution,200.0,point,13.831,2.0,0.013
+new regime,50.0,fixed-age,24.833,1.339,0.098
+new regime,50.0,lower-bound,16.536,1.638,0.071
+new regime,50.0,oracle,11.022,0.177,0.0
+new regime,50.0,point,16.471,1.533,0.068
+new regime,50.0,point-raw,33.396,9.41,0.452
+new regime,100.0,fixed-age,25.773,1.516,0.02
+new regime,100.0,lower-bound,18.356,2.954,0.032
+new regime,100.0,oracle,11.022,0.177,0.0
+new regime,100.0,point,18.248,2.756,0.031
+new regime,100.0,point-raw,45.292,28.016,0.316
+new regime,200.0,fixed-age,28.117,3.617,0.019
+new regime,200.0,lower-bound,18.346,1.628,0.005
+new regime,200.0,oracle,11.022,0.177,0.0
+new regime,200.0,point,18.338,1.597,0.005
+new regime,200.0,point-raw,69.931,62.445,0.266

@@ -1,0 +1,17 @@
+Sensors with <= 2 distinct values inside some operating condition:
+  FD001: ['s1', 's5', 's6', 's10', 's16', 's18', 's19']
+  FD002: ['s1', 's5', 's6', 's10', 's16', 's18', 's19']
+  FD003: ['s1', 's5', 's16', 's18', 's19']
+  FD004: ['s1', 's5', 's16', 's18', 's19']
+  dropped in this project (union over subsets): ['s1', 's5', 's6', 's10', 's16', 's18', 's19']
+
+FD002 has 6 operating conditions:
+cond
+42|0.84|100    13458
+20|0.70|100     8122
+10|0.25|100     8096
+0|0.00|100      8044
+35|0.84|100     8037
+25|0.62|60      8002
+
+corr(s11, RUL)  raw: -0.06   residual: -0.77

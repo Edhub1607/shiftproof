@@ -1,0 +1,13 @@
+subset,model,rmse,rmse_sd,nasa_score
+FD001,cnn-causal,14.76,0.75,386.73
+FD001,gbm-causal,12.7,0.0,241.55
+FD001,gbm-raw,17.31,0.0,1052.33
+FD002,cnn-causal,15.28,0.64,993.55
+FD002,gbm-causal,13.44,0.0,945.78
+FD002,gbm-raw,17.34,0.0,2328.26
+FD003,cnn-causal,15.62,0.31,997.88
+FD003,gbm-causal,13.99,0.0,525.02
+FD003,gbm-raw,21.06,0.0,3240.58
+FD004,cnn-causal,17.15,0.35,1613.77
+FD004,gbm-causal,15.12,0.0,1075.8
+FD004,gbm-raw,19.77,0.0,3676.42
